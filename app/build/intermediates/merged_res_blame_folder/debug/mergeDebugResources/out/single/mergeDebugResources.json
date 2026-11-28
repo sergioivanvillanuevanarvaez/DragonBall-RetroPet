@@ -1,0 +1,14 @@
+[
+    {
+        "merged": "com.cesba.retropet.app-debug-23:/drawable-anydpi-v26_ic_launcher.xml.flat",
+        "source": "com.cesba.retropet.app-main-25:/drawable-anydpi-v26/ic_launcher.xml"
+    },
+    {
+        "merged": "com.cesba.retropet.app-debug-23:/drawable_ic_launcher_fg.xml.flat",
+        "source": "com.cesba.retropet.app-main-25:/drawable/ic_launcher_fg.xml"
+    },
+    {
+        "merged": "com.cesba.retropet.app-debug-23:/drawable_ic_launcher.xml.flat",
+        "source": "com.cesba.retropet.app-main-25:/drawable/ic_launcher.xml"
+    }
+]

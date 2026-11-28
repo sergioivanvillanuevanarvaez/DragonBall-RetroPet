@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android">
+
+    <uses-permission android:name="android.permission.POST_NOTIFICATIONS" />
+
+    <application
+        android:allowBackup="true"
+        android:icon="@drawable/ic_launcher"
+        android:label="Dragon Ball"
+        android:theme="@style/Theme.RetroPet">
+
+        <activity android:name=".LoginActivity" android:exported="true">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+        </activity>
+        <activity android:name=".NewGameActivity" />
+        <activity android:name=".MainActivity" />
+        <activity android:name=".ShopActivity" />
+        <activity android:name=".RoomActivity" />
+        <activity android:name=".MissionsActivity" />
+        <activity android:name=".MemoryActivity" />
+        <activity android:name=".ReflexActivity" />
+        <activity android:name=".KameActivity" />
+        <activity android:name=".AvatarActivity" />
+        <activity android:name=".BattleActivity" />
+        <activity android:name=".CharactersActivity" />
+
+        <receiver android:name=".NotifReceiver" android:exported="false" />
+    </application>
+</manifest>
